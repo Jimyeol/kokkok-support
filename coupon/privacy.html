@@ -149,7 +149,7 @@
       <div class="notice">
         <p>개인정보처리자: mazecube</p>
         <p>문의 이메일: <a href="mailto:mazecubestudio@gmail.com">mazecubestudio@gmail.com</a></p>
-        <p><span class="label">시행일 2026-11-05</span></p>
+        <p><span class="label">시행일 2026-11-22</span></p>
       </div>
 
       <div class="meta" aria-label="처리 요약">
@@ -171,6 +171,7 @@
         <li>홈 화면 위젯에 보일 쿠폰 목록(브랜드, 상품명, 유효기간, 남은 금액)</li>
       </ul>
       <p>사진 속 글자와 바코드는 휴대폰 안에서 Google ML Kit(기기 내 처리)로 읽으며, 글자를 읽으려고 사진을 서버로 보내지 않습니다. 쿠폰콕콕은 AI 서비스에 사진이나 쿠폰 내용을 보내지 않습니다. 다만 Google ML Kit SDK는 기능 개선을 위해 기기·앱 정보, 성능 지표, 오류 코드 같은 진단 정보를 Google로 보낼 수 있습니다(사진 내용은 포함되지 않음). 공유 지갑이나 계정 백업을 쓸 때만 줄인 쿠폰 사진이 서버에 올라갑니다(3·4 참고).</p>
+      <p id="crash"><strong>앱 오류 보고:</strong> 앱이 비정상 종료되거나 처리하지 못한 오류가 나면, 문제를 고치기 위해 오류 내용(어느 코드에서 났는지), 기기 모델·운영체제 버전, 앱 버전, 앱 설치마다 만들어지는 무작위 식별자를 Firebase Crashlytics(Google LLC)로 보냅니다. 쿠폰 사진·쿠폰 내용·계정 정보·위치는 보내지 않으며, 광고나 분석에 쓰지 않습니다. 보고는 90일 뒤 자동으로 지워집니다.</p>
 
       <h2>2. 계정 연결 (선택)</h2>
       <p>카카오·네이버·구글·Apple 계정을 연결하면, 앱을 다시 설치하거나 휴대폰을 바꿔도 공유 지갑과 백업을 되찾을 수 있습니다.</p>
@@ -232,7 +233,7 @@
       <table>
         <thead><tr><th>받는 곳</th><th>내용</th></tr></thead>
         <tbody>
-          <tr><th>Google LLC (Firebase · ML Kit)</th><td>계정(Authentication), 공유 지갑·백업·알림 토큰 저장(Cloud Firestore, 서울 리전), 푸시 알림 전송(Cloud Messaging), 글자 인식 SDK의 진단 정보(ML Kit)</td></tr>
+          <tr><th>Google LLC (Firebase · ML Kit)</th><td>계정(Authentication), 공유 지갑·백업·알림 토큰 저장(Cloud Firestore, 서울 리전), 푸시 알림 전송(Cloud Messaging), 글자 인식 SDK의 진단 정보(ML Kit), 앱 오류 보고(Crashlytics)</td></tr>
           <tr><th>Cloudflare, Inc.</th><td>카카오·네이버 로그인 확인, 공유 지갑 알림 전송 서버(Workers). 요청을 처리하는 동안만 다루고 저장하지 않음</td></tr>
           <tr><th>카카오</th><td>카카오 로그인, 장소 검색(좌표·브랜드 이름), 지도 표시</td></tr>
           <tr><th>네이버</th><td>네이버 로그인</td></tr>
@@ -248,6 +249,7 @@
         <li>계정 삭제(설정 → 계정 연결 → 계정 삭제): 모든 공유 지갑에서 나가고, 계정 백업, 처음 쓰기 시작한 날짜 기록, 푸시 알림 토큰, 카카오·네이버 연결 정보, Firebase 계정을 지웁니다.</li>
         <li>계정을 연결하지 않고 공유 지갑만 쓴 경우: 설정 → 계정 연결 → '공유 지갑 데이터 삭제'를 누르면 모든 공유 지갑에서 나가고 푸시 알림 토큰, 처음 쓰기 시작한 날짜 기록, 익명 계정을 지웁니다.</li>
         <li>매장 근처 알림을 끄면 휴대폰에 등록한 매장 위치(지오펜스)와 대상 쿠폰 목록을 지웁니다.</li>
+        <li>앱 오류 보고: Firebase Crashlytics에 90일 동안 보관한 뒤 자동으로 지웁니다.</li>
       </ul>
 
       <h2>9. 이용자의 권리</h2>
