@@ -213,7 +213,7 @@
       <div class="notice">
         <p>Controller of personal information: mazecube</p>
         <p>Contact email: <a href="mailto:mazecubestudio@gmail.com">mazecubestudio@gmail.com</a></p>
-        <p><span class="label">Effective 2026-11-06 (previous version 2026-10-23)</span></p>
+        <p><span class="label">Effective 2026-11-24 (previous version 2026-11-06)</span></p>
       </div>
 
       <div class="meta" aria-label="Summary of data handling">
@@ -222,7 +222,7 @@
         <span class="tag">No advertising ID collected</span>
         <span class="tag">Firebase usage stats &amp; crash logs (excluding subscription details)</span>
         <span class="tag">No server backup</span>
-        <span class="tag">Frankfurter exchange rate API</span>
+        <span class="tag">Frankfurter &amp; ExchangeRate-API exchange rates</span>
       </div>
 
       <h2>1. Information We Handle</h2>
@@ -252,8 +252,9 @@
 
       <h2>3. Data Sent Outside the App</h2>
       <p>KokKok does not send the subscription names, amounts, billing dates, payment methods, notes, or photos you enter to an app server.</p>
-      <p>If automatic exchange rate updates are turned on, the app sends a request for US dollar (USD)-based exchange rates to the Frankfurter v1 public exchange rate API. The request contains only the currency codes to look up (KRW, JPY, GBP, AUD, CAD, EUR) and does not include any subscription information or amounts you have entered. Frankfurter states that its public API does not collect or log personal data, IP addresses, or request URLs.</p>
+      <p>If automatic exchange rate updates are turned on, the app sends a request for US dollar (USD)-based exchange rates to the Frankfurter v1 public exchange rate API. The request contains only the currency codes to look up (KRW, JPY, GBP, AUD, CAD, EUR, MXN, BRL, IDR, THB, HKD, SGD) and does not include any subscription information or amounts you have entered. Frankfurter states that its public API does not collect or log personal data, IP addresses, or request URLs.</p>
       <p>Frankfurter aggregates public reference rates from central banks and official institutions, and its v1 latest rates are updated daily based on the most recent business day. ECB statistics may be reused for commercial and non-commercial purposes, provided the source is acknowledged and the statistics are not modified. KokKok uses exchange rates only to calculate estimated amounts by converting the amounts you enter into the base currency you choose.</p>
+      <p>Frankfurter does not provide the New Taiwan dollar (TWD) or Vietnamese dong (VND), so the app fetches the latest USD-based rates for those currencies from ExchangeRate-API's public endpoint (open.er-api.com). This request also contains no subscription information or amounts.</p>
       <p>Exchange rate sources: <a href="https://frankfurter.dev/v1/">Frankfurter v1 API</a>, <a href="https://frankfurter.dev/license/">Frankfurter License & Terms</a>, <a href="https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html">ECB statistics reuse policy</a>. Source: Frankfurter and ECB statistics.</p>
 
       <h3>App Usage Statistics and Crash Logs (Firebase)</h3>
@@ -301,6 +302,7 @@
       <p>Changes on 2026-10-22: Added information about app usage statistics and crash logs (Firebase), loading service logos, exporting backup files, and home screen widgets.</p>
       <p>Changes on 2026-10-23: Added that app language (Korean, English, Japanese), region, and base currency settings are stored on your device, and that exchange rates are looked up for multiple currencies.</p>
       <p>Changes on 2026-11-06: Added service list and price updates (Firebase Remote Config), price change push notifications (Firebase Cloud Messaging), and optional card payment notification detection on Android.</p>
+      <p>Changes on 2026-11-24: Added more currencies for exchange rate lookups to support 13 languages and 18 regions, and added ExchangeRate-API as the source for New Taiwan dollar and Vietnamese dong rates.</p>
 
       <h2>9. Contact</h2>
       <p>For privacy-related inquiries, please contact us at the email address below.</p>

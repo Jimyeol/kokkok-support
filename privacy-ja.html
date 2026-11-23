@@ -213,7 +213,7 @@
       <div class="notice">
         <p>個人情報の取扱者：mazecube</p>
         <p>お問い合わせメール：<a href="mailto:mazecubestudio@gmail.com">mazecubestudio@gmail.com</a></p>
-        <p><span class="label">施行日 2026-11-06（旧版 2026-10-23）</span></p>
+        <p><span class="label">施行日 2026-11-24（旧版 2026-11-06）</span></p>
       </div>
 
       <div class="meta" aria-label="取扱いの概要">
@@ -222,7 +222,7 @@
         <span class="tag">広告IDを収集しません</span>
         <span class="tag">Firebaseによる利用統計・エラー記録（サブスク情報は除く）</span>
         <span class="tag">サーバーへのバックアップなし</span>
-        <span class="tag">Frankfurter 為替レートAPI</span>
+        <span class="tag">Frankfurter・ExchangeRate-API 為替レート</span>
       </div>
 
       <h2>1. 取り扱う情報</h2>
@@ -252,8 +252,9 @@
 
       <h2>3. 外部への送信</h2>
       <p>KokKokは、ご自身が入力したサブスク名、金額、支払日、支払い方法、メモ、写真をアプリのサーバーに送信しません。</p>
-      <p>為替レートの自動更新をオンにしている場合、アプリはFrankfurter v1 公開為替レートAPIに米ドル（USD）基準の為替レートをリクエストします。このリクエストには照会する通貨コード（KRW、JPY、GBP、AUD、CAD、EUR）のみが含まれ、ご自身が入力したサブスク情報や金額は含まれません。Frankfurterは、公開APIが個人データ、IPアドレス、リクエストURLを収集または記録しないと説明しています。</p>
+      <p>為替レートの自動更新をオンにしている場合、アプリはFrankfurter v1 公開為替レートAPIに米ドル（USD）基準の為替レートをリクエストします。このリクエストには照会する通貨コード（KRW、JPY、GBP、AUD、CAD、EUR、MXN、BRL、IDR、THB、HKD、SGD）のみが含まれ、ご自身が入力したサブスク情報や金額は含まれません。Frankfurterは、公開APIが個人データ、IPアドレス、リクエストURLを収集または記録しないと説明しています。</p>
       <p>Frankfurterは中央銀行や公的機関が公表する参照レートを集約して提供しており、v1の最新レートは直近の営業日を基準に毎日更新されます。ECBの統計は、出典を明記し統計を改変しないことを条件に、商用・非商用を問わず再利用が認められています。KokKokは為替レートを、入力された金額をご自身が選んだ基準通貨に換算した概算額の計算にのみ使用します。</p>
+      <p>台湾ドル（TWD）とベトナムドン（VND）はFrankfurterで提供されていないため、これらの通貨はExchangeRate-APIの公開エンドポイント（open.er-api.com）から米ドル基準の最新レートを取得します。このリクエストにもサブスク情報や金額は含まれません。</p>
       <p>為替レートの出典：<a href="https://frankfurter.dev/v1/">Frankfurter v1 API</a>、<a href="https://frankfurter.dev/license/">Frankfurter License & Terms</a>、<a href="https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html">ECB statistics reuse policy</a>。Source: Frankfurter and ECB statistics.</p>
 
       <h3>アプリの利用統計とエラー記録（Firebase）</h3>
@@ -301,6 +302,7 @@
       <p>2026-10-22の変更：アプリの利用統計・エラー記録（Firebase）、サービスのロゴの読み込み、バックアップファイルの書き出し、ホーム画面ウィジェットに関する内容を追加しました。</p>
       <p>2026-10-23の変更：アプリの言語（韓国語・英語・日本語）、地域、基準通貨の設定を端末内に保存すること、および複数通貨の為替レート照会に関する内容を反映しました。</p>
       <p>2026-11-06の変更：サービス一覧・料金の更新（Firebase Remote Config）、料金変更のプッシュ通知（Firebase Cloud Messaging）、Androidのカード決済通知の検出（任意機能）に関する内容を追加しました。</p>
+      <p>2026-11-24の変更：13言語・18地域への対応にあわせて為替レートを照会する通貨を増やし、台湾ドル・ベトナムドンのレートの取得元としてExchangeRate-APIを追加しました。</p>
 
       <h2>9. お問い合わせ</h2>
       <p>個人情報に関するお問い合わせは、以下のメールアドレスまでご連絡ください。</p>
